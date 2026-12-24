@@ -1,0 +1,1641 @@
+{
+ "now": 1798090570732,
+ "holdout_from": "2026-12-03",
+ "coins": [
+  {
+   "s": "A8",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "AAOIB",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "ACTSOL",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "AEON1",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "AERO",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "AGT",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "AI1",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "AIN",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "AINVDA",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "AIVO",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "AIX",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "AKE",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "ALABB",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "ALLINU",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "ALM",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "ALT",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "ALTSZN",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "AMCLUB",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "AMD",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "ANTFUN",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "ANTHROPIG",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "APM",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "APPB",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "APR",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "ARC",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "ARDR",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "ARROW",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "ART",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "ASTER",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "ATF",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "AXIS",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "AXT",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "AXTIB",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "BAN",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "BANK",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "BCT",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "BDX",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "BE",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "BEE1",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "BEG",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "BELIEVE",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "BETH",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "BGSC",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "BLESS",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "BLOB",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "BMT",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "BMTBSC",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "BNCOLD",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "BORDR",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "BRETT",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "BSB",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "BSPB",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "BTW",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "BULLA",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "BUN",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "CAPAPP",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "CAPETH",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "CASHCAT",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "CBRSB",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "CBRSG",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "CCF",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "CENT",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "CETS",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "CGY",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "CHOMP",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "CHUMP",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "CLANKER",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "CLAUDIA",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "COINDEPO",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "CROC",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "CRWVB",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "CT",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "CTR",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "CTX",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "CYBERLEEK",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "CZ",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "DEBIT",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "DELLG",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "DELOREAN",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "DGAI",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "DGB",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "DIA",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "DKA",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "DOOD",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "DOS",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "DRDR",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "DUST",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "EDEL",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "EDLB",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "EGLD",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "ELIZAOS",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "ERA",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "EVAA",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "EVT",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "EXBT",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "FB",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "FIGHT",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "FLNCB",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "FOXSY",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "FUN",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "FWOG",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "G",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "GALA",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "GATO",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "GEN",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "GIK",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "GM",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "GME1",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "GORK",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "GP",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "GRASS",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "GRAVITY",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "GRVT",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "GSSG",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "GSTOCK",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "GT",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "GTC",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "GTT",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "HDLR",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "HMTT",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "HODL2",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "HOOKR",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "ICNT",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "IDOL",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "INIT",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "INTWB",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "IOST",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "IRYS",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "JCT",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "JIMOTHY",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "JOTCHUA",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "JUGGERNAUT",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "KET",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "KNOTS",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "KONET",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "KORU",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "KORUB",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "KORUG",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "KRAFT",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "KYO",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "L3",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "LALA",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "LAPTOP",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "LIT",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "LITEG",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "LONGXIA",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "LVVA",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "LYN",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "LYON",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "MAGIC",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "MAMO",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "MANA3",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "MANCER",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "MBK",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "MCU",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "MEMECOIN",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "MEY",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "MEZO",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "MICRODUCK",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "MIHAO",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "MINIMAXG",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "MINT",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "MLK",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "MONITOR",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "MOO",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "MRNA",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "MTL",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "MTO",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "MTX",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "MUG",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "MUUB",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "MUUG",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "MVLLB",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "MVT",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "NBIS",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "NBISB",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "NBISG",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "NEAR",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "NEARKAT",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "NIUBI",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "NIULAI",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "NOMA",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "NVDA",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "NVDAG",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "OKAI",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "ONDO",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "OTC",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "OXT",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "PEARL",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "PHELIX",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "PLUME",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "PORTAL",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "POWER",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "PRIORS",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "PRSM",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "Q",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "QANX",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "QNTB",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "QUID1",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "RAM",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "REGENT",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "RIVER",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "RLC",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "ROCK",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "RSC",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "S",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "SBD",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "SCHIFFY",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "SECZB",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "SHANMIANMIAN",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "SHARE",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "SHAZB",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "SI",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "SKDDB",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "SKYAI",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "SNAT",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "SNDKG",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "SNT",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "SNXX",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "SNXXB",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "SNXXG",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "SOXL",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "SOXLB",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "SOXLG",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "SOXS",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "SOXSB",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "SOXSG",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "SPACECOIN",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "SPACEHOOD",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "STABLE",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "STAY",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "STONKEX",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "STRATO",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "STRK",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "STRX",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "SURPLUS",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "TAP",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "TENDIES",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "TIA",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "TOAD",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "TORN",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "TRUMP",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "TRUMPSOL",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "UAI",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "UBIK",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "UMX",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "UMXM",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "UPAL",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "UPC",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "UPROBINHOOD",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "US",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "USARB",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "USDEB",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "UVXYB",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "VANA1",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "VANT",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "VAYLA",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "VCC",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "VEREM",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "VERITY",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "VOLTA",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "VP",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "VRAX",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "W",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "WAL",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "WAVES",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "WELL",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "WLD",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "WOOD",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "WPAY",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "XDOG",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "XMR",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "XPL",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "XTEN",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "XWC",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "YVE",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "ZANO",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "ZC",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "ZEC",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "ZENT",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "ZETA",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "ZEUS",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "ZHIPUG",
+   "group": "explosive",
+   "holdout": true
+  },
+  {
+   "s": "ZRO",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "ZZZ",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "龙虾",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "BTC",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "ETH",
+   "group": "explosive",
+   "holdout": false
+  },
+  {
+   "s": "KCS",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "LTC",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "BNB",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "ENA",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "SHIB",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "NIGHT",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "SEI",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "PEPE",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "XAUM",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "DOT",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "RAVE",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "UNI",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "ADI",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "METAX",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "XPR",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "XLM",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "PIEVERSE",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "ELSA",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "VR",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "AVAX",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "DOGE",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "TRX",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "NEA",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "HOME",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "SUI",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "TAO",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "SOL",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "WIF",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "YOM",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "HYPE",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "TEA",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "LINK",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "ARB",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "XRP",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "AAVE",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "PREDICT",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "PWT",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "FOLKS",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "SIREN",
+   "group": "extra",
+   "holdout": true
+  }
+ ]
+}
