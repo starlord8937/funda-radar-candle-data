@@ -1,5 +1,5 @@
 {
- "now": 1798097339992,
+ "now": 1798105685135,
  "holdout_from": "2026-12-03",
  "coins": [
   {
@@ -1483,11 +1483,6 @@
    "holdout": false
   },
   {
-   "s": "XAUM",
-   "group": "extra",
-   "holdout": true
-  },
-  {
    "s": "DOT",
    "group": "extra",
    "holdout": false
@@ -1529,6 +1524,11 @@
   },
   {
    "s": "ELSA",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "PUMP",
    "group": "extra",
    "holdout": false
   },
