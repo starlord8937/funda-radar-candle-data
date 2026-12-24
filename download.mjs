@@ -5,7 +5,7 @@ import { createHash } from "node:crypto";
 
 const DAY = 86400000;
 const TF = { "5m": [300000, 90], "15m": [900000, 150], "1h": [3600000, 365], "4h": [14400000, 700], "1d": [86400000, 2000] };
-const EXTRA = 100, MIN_VOL = 500000;
+const EXTRA = 250, MIN_VOL = 100000;
 const hash = (s) => parseInt(createHash("sha1").update(s).digest("hex").slice(0, 8), 16);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -115,11 +115,11 @@ async function plan() {
   const have = new Set([...listed, "BTC", "ETH"]);
   let extra = [];
   try {
-    const j = await get("https://api.kucoin.com/api/v1/market/allTickers");
-    extra = j.data.ticker
-      .filter((t) => t.symbol.endsWith("-USDT") && +t.volValue >= MIN_VOL)
-      .map((t) => t.symbol.slice(0, -5))
-      .filter((s) => !have.has(s) && !/(3L|3S|UP|DOWN)$|^(USDC|USDD|DAI|TUSD|FDUSD)$/.test(s))
+    const j = await get("https://api.gateio.ws/api/v4/spot/tickers");
+    extra = j
+      .filter((t) => t.currency_pair.endsWith("_USDT") && +t.quote_volume >= MIN_VOL)
+      .map((t) => t.currency_pair.slice(0, -5))
+      .filter((s) => !have.has(s) && !/\d[LS]$|^(USDC|USDD|DAI|TUSD|FDUSD|USDE|USD1)$/.test(s))
       .sort((a, b) => hash(a) - hash(b))
       .slice(0, EXTRA);
   } catch (e) {
