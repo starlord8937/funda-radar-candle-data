@@ -1,5 +1,5 @@
 {
- "now": 1798105685135,
+ "now": 1798119724465,
  "holdout_from": "2026-12-03",
  "coins": [
   {
@@ -1443,14 +1443,99 @@
    "holdout": false
   },
   {
-   "s": "KCS",
+   "s": "SOSO",
    "group": "extra",
    "holdout": true
+  },
+  {
+   "s": "ZEST",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "PONS",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "UNHON",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "GAIN",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "KCT",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "O",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "AO",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "ALEO",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "MSTRON",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "FLR",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "NFLXON",
+   "group": "extra",
+   "holdout": false
   },
   {
    "s": "LTC",
    "group": "extra",
    "holdout": true
+  },
+  {
+   "s": "UP",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "SPYG",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "ALLO",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "ARIA",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "ESPORTS",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "JELLYJELLY",
+   "group": "extra",
+   "holdout": false
   },
   {
    "s": "BNB",
@@ -1463,7 +1548,82 @@
    "holdout": false
   },
   {
-   "s": "SHIB",
+   "s": "CTC",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "MEME",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "RAIN",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "INTER",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "ACN1",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "QQQON",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "MMT",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "LLYON",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "SPCXON",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "FET",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "GRAM",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "AAPLON",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "MSFTG",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "ICP",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "WMTG",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "HOODON",
    "group": "extra",
    "holdout": false
   },
@@ -1473,12 +1633,72 @@
    "holdout": false
   },
   {
-   "s": "SEI",
+   "s": "RLS",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "ON",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "AVGOON",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "CSCOON",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "CVXON",
    "group": "extra",
    "holdout": true
   },
   {
+   "s": "SMHG",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "TLTON",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "INJ",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "WEMIX",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "RITUAL",
+   "group": "extra",
+   "holdout": false
+  },
+  {
    "s": "PEPE",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "BCH",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "TAG",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "KOON",
    "group": "extra",
    "holdout": false
   },
@@ -1488,7 +1708,7 @@
    "holdout": false
   },
   {
-   "s": "RAVE",
+   "s": "NFLXG",
    "group": "extra",
    "holdout": true
   },
@@ -1498,17 +1718,22 @@
    "holdout": false
   },
   {
-   "s": "ADI",
+   "s": "ZK",
    "group": "extra",
    "holdout": true
   },
   {
-   "s": "METAX",
+   "s": "MBG",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "PNUT",
    "group": "extra",
    "holdout": true
   },
   {
-   "s": "XPR",
+   "s": "AMZNON",
    "group": "extra",
    "holdout": false
   },
@@ -1518,14 +1743,34 @@
    "holdout": false
   },
   {
+   "s": "KOMA",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "GOOGLG",
+   "group": "extra",
+   "holdout": true
+  },
+  {
    "s": "PIEVERSE",
    "group": "extra",
    "holdout": true
   },
   {
-   "s": "ELSA",
+   "s": "MRVLG",
    "group": "extra",
    "holdout": false
+  },
+  {
+   "s": "IVVG",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "METAG",
+   "group": "extra",
+   "holdout": true
   },
   {
    "s": "PUMP",
@@ -1533,7 +1778,17 @@
    "holdout": false
   },
   {
+   "s": "CRCLX",
+   "group": "extra",
+   "holdout": true
+  },
+  {
    "s": "VR",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "SENT",
    "group": "extra",
    "holdout": true
   },
@@ -1541,6 +1796,36 @@
    "s": "AVAX",
    "group": "extra",
    "holdout": false
+  },
+  {
+   "s": "DEEP",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "ANTX",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "VIRTUAL",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "TLM",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "LAB",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "SKY",
+   "group": "extra",
+   "holdout": true
   },
   {
    "s": "DOGE",
@@ -1553,7 +1838,52 @@
    "holdout": false
   },
   {
-   "s": "NEA",
+   "s": "DASH",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "CNPY",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "TSLAX",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "XAUT",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "PG",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "ETHFI",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "PNG",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "RENDER",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "ETC",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "AAPLG",
    "group": "extra",
    "holdout": false
   },
@@ -1561,6 +1891,31 @@
    "s": "HOME",
    "group": "extra",
    "holdout": false
+  },
+  {
+   "s": "AVAAI",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "STONK",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "SKHYON",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "CRV",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "TQQQG",
+   "group": "extra",
+   "holdout": true
   },
   {
    "s": "SUI",
@@ -1573,7 +1928,137 @@
    "holdout": false
   },
   {
+   "s": "SLVON",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "PAXG",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "BIRB",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "H",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "AKT",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "MSTRX",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "TRUST",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "CROSS",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "FARTCOIN",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "ORCLG",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "AIOT",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "TSLAG",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "PLTRG",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "ADA",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "XCN",
+   "group": "extra",
+   "holdout": false
+  },
+  {
    "s": "SOL",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "WLFI",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "CRO",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "APEPE",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "AMDON",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "EUL",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "ANTON",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "SPCXX",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "NOT",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "STOC",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "POL",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "DRV",
    "group": "extra",
    "holdout": false
   },
@@ -1583,7 +2068,22 @@
    "holdout": false
   },
   {
-   "s": "YOM",
+   "s": "FOLD",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "BABAON",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "SAPIEN",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "SAMSUNGG",
    "group": "extra",
    "holdout": false
   },
@@ -1593,7 +2093,127 @@
    "holdout": false
   },
   {
-   "s": "TEA",
+   "s": "LDO",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "PROVE",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "ALGO",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "STAR",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "JUP",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "OVR",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "MCDON",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "BTR",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "NVDAON",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "SYN",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "KAS",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "PLTRON",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "QQQG",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "WDCG",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "BR",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "MOVR",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "JPMG",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "BSV",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "MEGA",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "RVN",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "PGON",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "TOSHI",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "ZBCN",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "CFX",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "JTO",
    "group": "extra",
    "holdout": false
   },
@@ -1608,9 +2228,94 @@
    "holdout": true
   },
   {
+   "s": "IAUON",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "OKB",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "AVGOG",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "CC",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "MSFTON",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "TSLAON",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "LRCXG",
+   "group": "extra",
+   "holdout": true
+  },
+  {
    "s": "XRP",
    "group": "extra",
    "holdout": false
+  },
+  {
+   "s": "AMDG",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "USDY",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "APT",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "SD",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "BEAT",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "PEPON",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "CYS",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "METAON",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "AGGON",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "FF",
+   "group": "extra",
+   "holdout": true
   },
   {
    "s": "AAVE",
@@ -1618,24 +2323,174 @@
    "holdout": false
   },
   {
-   "s": "PREDICT",
+   "s": "FUEL",
    "group": "extra",
    "holdout": false
   },
   {
-   "s": "PWT",
+   "s": "SPCXG",
    "group": "extra",
    "holdout": false
   },
   {
-   "s": "FOLKS",
+   "s": "OPENAI",
    "group": "extra",
    "holdout": false
   },
   {
-   "s": "SIREN",
+   "s": "HBAR",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "INTCG",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "USELESS",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "SBUXON",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "CFG",
    "group": "extra",
    "holdout": true
+  },
+  {
+   "s": "ZIG",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "VVV",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "MNT",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "FIL",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "ANTG",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "AMZNG",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "AIOZ",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "RLUSD",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "DNA",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "PENGU",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "NVDAX",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "BRKBG",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "WET",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "QQQX",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "XDC",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "LLYG",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "HEI",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "MON",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "CSCOG",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "MSTRG",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "OP",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "SPYON",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "PI",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "GOOGLON",
+   "group": "extra",
+   "holdout": true
+  },
+  {
+   "s": "SPYX",
+   "group": "extra",
+   "holdout": false
+  },
+  {
+   "s": "GRIFFAIN",
+   "group": "extra",
+   "holdout": false
   }
  ]
 }
